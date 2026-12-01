@@ -343,9 +343,7 @@ export default function AdminDiscountsPage() {
     }
 
     if (
-      form.loai_ma === "NEW_CUSTOMER" &&
-      !form.moi_khach_mot_lan
-    ) {
+      form.loai_ma === "NEW_CUSTOMER" && !form.moi_khach_mot_lan) {
       setError("Mã khách hàng mới phải giới hạn mỗi khách hàng một lần.");
       return;
     }
@@ -757,7 +755,7 @@ export default function AdminDiscountsPage() {
         )}
       </section>
 
-      {/* FORM THÊM / CHỈNH SỬA MÃ GIẢM GIÁ */}
+      {/* THÊM / CHỈNH SỬA MÃ GIẢM GIÁ */}
       {showForm && (
         <div
           onClick={closeForm}
